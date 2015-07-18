@@ -38,4 +38,4 @@ Useful models seldom lie on the surface. As we come to understand the domain and
 
 Knowledge crunching is an exploration, and you can't know where you will end up.
 
-[Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/%22Domain-Driven-Design%22-by-Eric-Evans) | [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-2---Communication-and-the-Use-of-Language)
+[Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/%22Domain-Driven-Design%22-by-Eric-Evans) | [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-2-Communication-and-the-Use-of-Language)
