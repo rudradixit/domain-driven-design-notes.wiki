@@ -25,3 +25,5 @@ A model is a selectively simplified and consciously structured form of knowledge
 The heart of software is its ability to solve domain-related problems for its user. Developers have to steep themselves in the domain to build up knowledge of the business.
 
 Yet these are not priorities on most software projects. Technical people enjoy quantifiable problems that exercise their technical skills. Complexity in the heart of software has to be tackled head-on. To do otherwise is to risk irrelevance. Leaders within a team who understand the centrality of the domain can put their software project back on course when development of a model that reflects deep understanding gets lost in the shuffle.
+
+[Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-1---Crunching-Knowledge)
