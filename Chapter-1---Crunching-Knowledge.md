@@ -37,3 +37,5 @@ It is through knowledge crunching in close collaboration with software experts t
 Useful models seldom lie on the surface. As we come to understand the domain and the needs of the application, we usually discard superficial model elements that seemed important in the beginning, or we shift their perspective. Subtle abstractions emerge that would not have occurred to us at the outset but that pierce to the heart of the matter.
 
 Knowledge crunching is an exploration, and you can't know where you will end up.
+
+[Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/%22Domain-Driven-Design%22-by-Eric-Evans)   [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-2---Communication-and-the-Use-of-Language)
