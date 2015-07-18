@@ -36,4 +36,26 @@ An object that represents a descriptive aspect of the domain with no conceptual 
 
 When you care only about the attributes of an element of the model, classify it as a Value Object. Make it express the meaning of the attributes it conveys and give it related functionality. Treat the Value Object as immutable. Don't give it any identity and avoid the design complexities necessary to maintain Entities.
 
+### Designing Value Objects
+
+We don't care which instance we have of a Value Object. This involves making choices about copying, sharing, and immutability.
+
+The economy of copying versus sharing depends on the implementation environment. Although copies may clog the system with huge numbers of objects, sharing can slow down a distributed system.
+
+Sharing is best restricted to those cases in which it is most valuable and least troublesome:
+
+* When saving space or object count is critical
+* When communication overhead is low
+* When the shared objects is strictly immutable
+
+When to allow mutability for value objects?
+
+* If the value changes frequently
+* If object creation or deletion is expensive
+* If replacement (rather than modification) will disturb clustering
+* If there is not much sharing of values, or if such sharing is forgone to improve clustering or for some other technical reason
+* If a Value Object is mutable, it _must not_ be shared.
+
+## Services
+
 [Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-4-Isolating-The-Domain) | [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-6-The-Lifecycle-Of-A-Domain-Object)
