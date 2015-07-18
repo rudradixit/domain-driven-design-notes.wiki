@@ -44,4 +44,4 @@ One model should underlie implementation, design, and team communication. Having
 
 There is no need for explanatory models to be object models, and its generally best if they are not.
 
-[Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-2---Communication-and-the-Use-of-Language)   [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-3-Binding-Model-and-Implementation)
+[Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-1---Crunching-Knowledge) | [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-3-Binding-Model-and-Implementation)
