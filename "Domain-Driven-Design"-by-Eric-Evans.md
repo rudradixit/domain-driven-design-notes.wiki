@@ -49,3 +49,9 @@ Good programmers will naturally start to abstract and develop a model that can d
 The constant refinement of the domain model forces the developers to learn the important principles of the business they are assisting, rather than to produce functions mechanically.
 
 These models are never perfect; they evolve. They must be practical and useful in making sense of the domain. Thy must be rigorous enough to make the application simple to implement and understand.
+
+### Continuous Learning
+
+_When we set out to write software, we never know enough_. Domains that seem less technically daunting can be deceiving: we don't realize how much we don't know. This ignorance leads us to make false assumptions.
+
+Highly productive teams grow their knowledge consciously, practicing _continuous learning_. For developers, this means improving technical knowledge, along with general domain modeling skills. But it also includes serious learning about the specific domain they are working in.
