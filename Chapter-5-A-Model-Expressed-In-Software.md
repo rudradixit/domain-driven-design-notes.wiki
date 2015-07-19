@@ -58,4 +58,16 @@ When to allow mutability for value objects?
 
 ## Services
 
+Some concepts from the domain aren't natural to model as objects. Forcing the required domain functionality to be the responsibility of an Entity or Value Object either distorts the definition of a model-based object or adds meaningless artificial objects.
+
+A Service is an operation offered as an interface that stands alone in the model, without encapsulating state. It tends to be named for an activity, rather than an entity - a verb rather than a noun. Operation names should come from the Ubiquitous Language or be introduced into it. Parameters and results should be domain objects.
+
+A good Service has three characteristics:
+
+1. The operation relates to a domain concept that is not a natural part of an Entity or Value Object
+1. The interface is defined in terms of other elements of the domain model
+1. The operation is stateless
+
+Statelessness here means that any client can use any instance of a particular Service without regard to the instance's individual history.
+
 [Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-4-Isolating-The-Domain) | [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-6-The-Lifecycle-Of-A-Domain-Object)
