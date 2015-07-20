@@ -13,4 +13,5 @@ An Aggregate is a cluster of associated objects that we treat as a unit for the 
 * When a change to any object within the Aggregate boundary is committed, all invariants of the whole Aggregate must be satisfied.
 
 
+
 [Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-5-A-Model-Expressed-In-Software) | [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-7-Using-The-Language)
