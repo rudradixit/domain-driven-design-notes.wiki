@@ -12,6 +12,32 @@ An Aggregate is a cluster of associated objects that we treat as a unit for the 
 * A delete operation must remove everything within the Aggregate boundary at once.
 * When a change to any object within the Aggregate boundary is committed, all invariants of the whole Aggregate must be satisfied.
 
+### Factory
 
+Creation of an object can be a major operation in itself, but complex assembly operations do not fit the responsibility of the created objects. Combining such responsibilities can produce ungainly designs that are hard to understand. Making the client direct construction muddies the design of the client, breaches encapsulation of the assembled object or Aggregate, and overly couples the client to the implementation of the created object.
+
+Shift the responsibility for creating instances of complex objects and Aggregates to a separate object, which may itself have no responsibility in the domain model but is still part of the domain design. Provide an interface that encapsulates all complex assembly and that does not require the client to reference concrete classes of the objects being instantiated. Create entire Aggregates as a piece, enforcing their invariants.
+
+The two basic requirements for any good Factory:
+
+1. Each creation method is atomic and enforces all invariants of the created object of Aggregate. A Factory should only be able to produce an object in a consistent state. For an Entity, this means the creation of the entire Aggregate, with all invariants satisfied, but probably with optional elements still to be added. For an immutable Value Object, this means that all attributes are initialized to their correct final state. If the interface makes it possible to request an object that can't be created correctly, the an exception should be raised or some other mechanism should be invoked that will ensure that no improper return value is possible.
+1. The Factory should be abstracted to the type desired, rather the the concrete class(es).
+
+#### When a Constructor is All You Need
+
+The trade-offs favor a bare, public constructor in the following circumstances:
+
+1. The class is the type. It is not part of any interesting hierarchy, and it isn't used polymorphically by implementing an interface.
+1. The client cares about the implementation, perhaps as a way of choosing a Strategy.
+1. All of the attributes of the object are available to the client, so that no object creation gets nested inside the constructor exposed to the client.
+1. The construction is not complicated.
+1. A public constructor must follow the same rules as a Factory: It must be an atomic operation that satisfies all invariants of the created object.
+
+#### Designing the Interface
+
+When designing the method signature of a Factory, whether standalone or Factory Method, keep in mind two points:
+
+* _Each operation must be atomic_. You have to pass everything needed to create a complete product in a single interaction with the Factory. You also have to decide what will happen if creation fails, in the event that some invariant isn't satisfied. You could throw an exception or just return a null. To be consistent, considering adopting a coding standard for failures in Factories.
+* _The Factory will be coupled to its arguments_. If you are not careful in your selection of input parameters, you can create a rat's nest of dependencies. The degree of coupling will depend on what you do with the argument. If it is simply plugged into the product, you've created a modest dependency. If you are picking parts out of the argument to use in the construction, the coupling gets tighter.
 
 [Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-5-A-Model-Expressed-In-Software) | [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-7-Using-The-Language)
