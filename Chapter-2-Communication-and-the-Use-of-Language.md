@@ -1,4 +1,4 @@
-## Chapter 2 - Communication and the Use of Language
+[Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-1---Crunching-Knowledge) | [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-3-Binding-Model-and-Implementation)
 
 A domain model can be the core of a common language for a software project. The model is a set of concepts built up in the heads of people on the project, with terms and relationships that reflect domain insight. These terms and interrelationships provide the semantics of a language that is tailored to the domain while being precise enough for technical development. This is a crucial cord that weaves the model into development activity and binds it with the code.
 
