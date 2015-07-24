@@ -1,3 +1,5 @@
+[Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-2-Communication-and-the-Use-of-Language) | [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-4-Isolating-the-Domain)
+
 Models come in many varieties and serve many roles, even those restricted to the context of a software development project. Domain-driven design calls for a model that doesn't just aid early analysis but is the very foundation of the design.
 
 ### Model-Driven Design
