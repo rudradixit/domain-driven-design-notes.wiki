@@ -1,3 +1,5 @@
+[Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-5-A-Model-Expressed-In-Software) | [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-7-Using-The-Language)
+
 ### Aggregates
 
 It is difficult to guarantee the consistency of changes to objects in a model with complex associations. Invariants need to be maintained that apply to closely related groups of objects, not just discrete objects. Yet cautious locking schemes cause multiple users to interfere pointlessly with each other and make a system unusable.
