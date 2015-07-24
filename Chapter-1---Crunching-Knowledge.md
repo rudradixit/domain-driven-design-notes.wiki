@@ -1,3 +1,5 @@
+[Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/%22Domain-Driven-Design%22-by-Eric-Evans) | [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-2-Communication-and-the-Use-of-Language)
+
 ### Ingredients of Effective Modeling
 
 1. _Binding the model and the implementation_. Prototypes.
