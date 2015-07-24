@@ -6,6 +6,8 @@ If you haven't read the book, stop right now and buy the [book](http://www.amazo
 
 All excerpts below were extracted from the book and belong to the author.
 
+[Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-1---Crunching-Knowledge)
+
 # Domain Driven Design - Eric Evans
 
 ## Putting the Domain Model to Work
