@@ -12,4 +12,8 @@ Refactoring is the redesign of software in ways that do not change its functiona
 
 The catalog in _Refactoring_ (Fowler 1999) covers most of the micro-refactorings that come up regularly. Each is motivated primarily be some problem that can be observed in the code itself. By contrast, domain models are transformed in such a range of ways as new insights emerge that a comprehensive catalog would be impossible to compile.
 
+### Deep Models
+
+A deep model provides a lucid expression of the primary concerns of the domain experts and their most relevant knowledge while it sloughs off the superficial aspects of the domain.
+
 [Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-6-The-Lifecycle-Of-A-Domain-Object) | [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-8-Breakthrough)
