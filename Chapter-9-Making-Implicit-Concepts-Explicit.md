@@ -56,4 +56,12 @@ A Specification states a constraint on the state of another object, which may or
 
 Create explicit predicate-like Value Objects for specialized purposes. A Specification is a predicate that determines if an object does or does not satisfy some criteria.
 
+Much of the value of Specification is that it unifies application functionality that may seem quite different. We might need to specify the state of an object for one or more of these three purposes.
+
+1. _Validation_ - To validate an object to see if it fulfills some need or is ready for some purpose.
+1. _Selection_ - To select an object from a collection (as in the case of querying for overdue invoices).
+1. _Building_ - To specify the creation of a new object to fit some need.
+
+
+
 [Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/Part-III-Refactoring-Toward-Deeper-Insight) | [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-10-Supple-Design)
