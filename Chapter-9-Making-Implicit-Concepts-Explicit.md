@@ -46,6 +46,14 @@ When there is more than one way to carry out a process, another approach is to m
 
 The key to distinguishing a process that ought to be made explicit from one that should be hidden is simple: Is this something the domain experts talk about, or is it just part of the mechanism of the computer program?
 
+### Specification
 
+Business rules often do not fit the responsibility of any of the obvious Entities or Value Objects, and their variety and combinations can overwhelm the basic meaning of the domain object. But moving the rules out of the domain layer is even worse, since the domain code no longer expresses the model.
+
+Logic programming provides the concept of separate, combinable, rule objects called "predicates", but full implementation of this concept with objects is cumbersome. It is also so general that it doesn't communicate intent as much as more specialized designs.
+
+A Specification states a constraint on the state of another object, which may or may not be present. It has multiple uses, but one that conveys the most basic concept is that a Specification can test any object to see if it satisfies the specified criteria.
+
+Create explicit predicate-like Value Objects for specialized purposes. A Specification is a predicate that determines if an object does or does not satisfy some criteria.
 
 [Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/Part-III-Refactoring-Toward-Deeper-Insight) | [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-10-Supple-Design)
