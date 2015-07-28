@@ -28,4 +28,24 @@ Even with ample support from domain experts, it pays to look at the literature t
 
 Experimentation is the way to learn what works and doesn't. Trying to avoid missteps in design will result in a lower quality result because it will be based on less experience. And it can easily take longer than a series of quick experiments.
 
+### Explicit Constraints
+
+Factoring the constraint into its own method allows us to give it an intention-revealing name that makes the constraint explicit in our design. It is now a named thing we can discuss. This approach also gives the constraint room. A more complex rule might easily produce a method longer than its caller. This way, the caller stays simple and focused on its task while the constraint can grow in complexity if need be.
+
+Here are some warnings that a constraint is distorting the design of its host object:
+
+1. Evaluating a constraint requires data that does not otherwise fit the object's definition.
+1. Related rules appear in multiple objects, forcing duplication or inheritance between objects that are not otherwise a family.
+1. A lot of design and requirements conversation revolves around the constraints, but in the implementation, they are hidden away in procedural code.
+
+### Processes as Domain Objects
+
+A Service is one way of expressing such a process explicitly, while still encapsulating the extremely complex algorithms.
+
+When there is more than one way to carry out a process, another approach is to make the algorithm itself, or some key part of it, an object in its own right. The choice between processes becomes a choice between these objects, each of which represents a different Strategy.
+
+The key to distinguishing a process that ought to be made explicit from one that should be hidden is simple: Is this something the domain experts talk about, or is it just part of the mechanism of the computer program?
+
+
+
 [Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/Part-III-Refactoring-Toward-Deeper-Insight) | [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-10-Supple-Design)
