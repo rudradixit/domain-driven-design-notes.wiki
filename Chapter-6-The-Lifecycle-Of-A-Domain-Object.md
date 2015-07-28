@@ -1,4 +1,4 @@
-[Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-5-A-Model-Expressed-In-Software) | [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-7-Using-The-Language)
+[Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-5-A-Model-Expressed-In-Software) | [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Part-III-Refactoring-Toward-Deeper-Insight)
 
 ### Aggregates
 
@@ -52,4 +52,4 @@ A Repository represents all objects of a certain type as a conceptual set (usual
 
 For each type of object that needs global access, create an object that can provide the illusion of an in-memory collection of all objects of that type. Set up access through a well-known global interface. Provide methods to add and remove objects, which will encapsulate the actual insertion or removal of data in the data store. Provide methods that select objects based on some criteria and return fully instantiated objects of collections of objects whose attributes values meet the criteria, thereby encapsulating the actual storage and query technology. Provide Repositories only for Aggregate roots that actually need direct access. Keep the client focused on the model, delegating all object storage and access to the Repositories.
 
-[Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-5-A-Model-Expressed-In-Software) | [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-7-Using-The-Language)
+[Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-5-A-Model-Expressed-In-Software) | [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Part-III-Refactoring-Toward-Deeper-Insight)
