@@ -1,4 +1,4 @@
-[Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-6-The-Lifecycle-Of-A-Domain-Object) | [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-8-Breakthrough)
+[Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-6-The-Lifecycle-Of-A-Domain-Object) | [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-9-Making-Implicit-Concepts-Explicit)
 
 Success developing useful models comes down to three points.
 
@@ -16,4 +16,4 @@ The catalog in _Refactoring_ (Fowler 1999) covers most of the micro-refactorings
 
 A deep model provides a lucid expression of the primary concerns of the domain experts and their most relevant knowledge while it sloughs off the superficial aspects of the domain.
 
-[Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-6-The-Lifecycle-Of-A-Domain-Object) | [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-8-Breakthrough)
+[Previous](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-6-The-Lifecycle-Of-A-Domain-Object) | [Next](https://github.com/rudradixit/domain-driven-design-notes/wiki/Chapter-9-Making-Implicit-Concepts-Explicit)
